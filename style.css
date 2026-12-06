@@ -1,0 +1,139 @@
+/* Endocrine Glands - simple stylesheet */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #222;
+  background: #eef3f8;
+}
+
+header {
+  background: #1f4e79;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+header h1 { margin: 0; font-size: 28px; }
+header p { margin: 5px 0 0; font-size: 14px; color: #cfe2f3; }
+
+nav { background: #163a5c; }
+nav ul {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 1000px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+nav a {
+  display: block;
+  padding: 10px 14px;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+nav a:hover, nav a.active { background: #e67e22; }
+
+#menu-btn {
+  display: none;
+  width: 100%;
+  padding: 10px;
+  background: #163a5c;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+main {
+  max-width: 900px;
+  margin: 20px auto;
+  background: white;
+  padding: 25px 30px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+
+h2 { color: #1f4e79; border-bottom: 3px solid #e67e22; padding-bottom: 5px; }
+h3 { color: #2e75b6; margin-top: 25px; }
+
+img { max-width: 100%; height: auto; }
+.pic { text-align: center; margin: 15px 0; }
+.pic img { border: 1px solid #ccc; padding: 4px; background: white; }
+.pic p { font-size: 13px; color: #555; margin: 4px 0 0; }
+.pic-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.pic-row .pic { max-width: 300px; }
+
+.note {
+  background: #fff4e0;
+  border-left: 5px solid #e67e22;
+  padding: 10px 15px;
+  margin: 15px 0;
+}
+
+table { border-collapse: collapse; width: 100%; margin: 15px 0; }
+th, td { border: 1px solid #bbb; padding: 8px; text-align: left; font-size: 15px; }
+th { background: #1f4e79; color: white; }
+tr:nth-child(even) td { background: #f3f7fb; }
+
+details {
+  border: 1px solid #bcd0e4;
+  border-radius: 4px;
+  margin: 10px 0;
+  padding: 8px 12px;
+  background: #f7fafd;
+}
+summary { cursor: pointer; font-weight: bold; color: #1f4e79; }
+
+/* home page cards */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 15px; margin-top: 15px; }
+.card {
+  display: block;
+  padding: 15px;
+  border: 1px solid #bcd0e4;
+  border-radius: 6px;
+  background: #f7fafd;
+  color: #222;
+  text-decoration: none;
+}
+.card:hover { border-color: #e67e22; background: #fff8ef; }
+.card h4 { margin: 0 0 5px; color: #1f4e79; }
+.card p { margin: 0; font-size: 14px; }
+
+/* prev / next buttons */
+.page-nav { display: flex; justify-content: space-between; margin-top: 30px; }
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #1f4e79;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+.btn:hover { background: #e67e22; }
+
+/* quiz */
+.question { margin: 20px 0; padding: 12px 15px; border: 1px solid #ddd; border-radius: 4px; }
+.question p { margin: 0 0 8px; font-weight: bold; }
+.question label { display: block; padding: 3px 0; cursor: pointer; }
+.question.correct { background: #e6f6e6; border-color: #5cb85c; }
+.question.wrong { background: #fdeaea; border-color: #d9534f; }
+.feedback { font-size: 14px; margin-top: 6px; }
+#result { margin-top: 20px; padding: 15px; background: #e8f1fa; border-radius: 4px; font-size: 18px; text-align: center; display: none; }
+
+footer { text-align: center; padding: 15px; font-size: 13px; color: #555; }
+
+@media (max-width: 700px) {
+  main { margin: 0; padding: 18px 15px; border-radius: 0; }
+  #menu-btn { display: block; }
+  nav ul { display: none; flex-direction: column; }
+  nav ul.open { display: flex; }
+  header h1 { font-size: 22px; }
+}

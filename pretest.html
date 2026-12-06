@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pre-Modular Self Assessment | Endocrine Glands</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Endocrine Glands</h1>
+    <p>A web based learning module in Biology (Higher Secondary level)</p>
+  </header>
+
+  <button id="menu-btn">&#9776; Menu</button>
+  <nav>
+    <ul id="menu-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="overview.html">Overview</a></li>
+      <li><a href="objectives.html">Objectives</a></li>
+      <li><a href="functions.html">Functions</a></li>
+      <li><a href="pituitary.html">Pituitary</a></li>
+      <li><a href="thyroid.html">Thyroid</a></li>
+      <li><a href="parathyroid.html">Parathyroid</a></li>
+      <li><a href="adrenal.html">Adrenal</a></li>
+      <li><a href="pancreas.html">Pancreas</a></li>
+      <li><a href="gonads.html">Gonads</a></li>
+      <li><a href="conclusion.html">Conclusion</a></li>
+      <li><a href="pretest.html" class="active">Pre-Test</a></li>
+      <li><a href="posttest.html">Post-Test</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Pre-Modular Self Assessment</h2>
+    <p>Take this short test to check your knowledge before you start. If you score less than 50%, it is well worth studying this module. If you score between 50% and 80%, you may skim through the pages. If you score above 80%, you already know the topic well.</p>
+    <div id="quiz"></div>
+    <p>
+      <button class="btn" onclick="submitQuiz()">Submit</button>
+      <button class="btn" onclick="resetQuiz()">Reset</button>
+    </p>
+    <div id="result"></div>
+  </main>
+
+  <footer>Web Based Learning in Biology &ndash; Endocrine Glands</footer>
+  <script>
+    var questions = [
+  {
+    "text": "Endocrine glands are important in maintaining?",
+    "options": [
+      "Blood circulation",
+      "Nervous response",
+      "Feedback mechanism",
+      "Internal environment"
+    ],
+    "answer": 3
+  },
+  {
+    "text": "Pituitary is designated as the?",
+    "options": [
+      "Chemical messenger",
+      "Master gland",
+      "Chemical coordination",
+      "Hypothalamus"
+    ],
+    "answer": 1
+  },
+  {
+    "text": "Excessive secretion of growth hormone results in?",
+    "options": [
+      "Gigantism",
+      "Dwarfism",
+      "Polyuria",
+      "Polydipsia"
+    ],
+    "answer": 0
+  },
+  {
+    "text": "Follicle stimulating hormone (FSH) promotes the growth of?",
+    "options": [
+      "Skeletal development",
+      "Thyroxine",
+      "Oxytocin",
+      "Graafian follicles"
+    ],
+    "answer": 3
+  },
+  {
+    "text": "The amino acid residue in thyroxine is?",
+    "options": [
+      "Calcitonin",
+      "Tyrosine",
+      "Parathormone",
+      "Insulin"
+    ],
+    "answer": 1
+  }
+];
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

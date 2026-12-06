@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post-Modular Self Assessment | Endocrine Glands</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Endocrine Glands</h1>
+    <p>A web based learning module in Biology (Higher Secondary level)</p>
+  </header>
+
+  <button id="menu-btn">&#9776; Menu</button>
+  <nav>
+    <ul id="menu-list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="overview.html">Overview</a></li>
+      <li><a href="objectives.html">Objectives</a></li>
+      <li><a href="functions.html">Functions</a></li>
+      <li><a href="pituitary.html">Pituitary</a></li>
+      <li><a href="thyroid.html">Thyroid</a></li>
+      <li><a href="parathyroid.html">Parathyroid</a></li>
+      <li><a href="adrenal.html">Adrenal</a></li>
+      <li><a href="pancreas.html">Pancreas</a></li>
+      <li><a href="gonads.html">Gonads</a></li>
+      <li><a href="conclusion.html">Conclusion</a></li>
+      <li><a href="pretest.html">Pre-Test</a></li>
+      <li><a href="posttest.html" class="active">Post-Test</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Post-Modular Self Assessment</h2>
+    <p>After completing the module you should be able to score 80% or more. If you do not score well, study the pages once more and try again.</p>
+    <div id="quiz"></div>
+    <p>
+      <button class="btn" onclick="submitQuiz()">Submit</button>
+      <button class="btn" onclick="resetQuiz()">Reset</button>
+    </p>
+    <div id="result"></div>
+    <div class="page-nav"><a class="btn" href="conclusion.html">&laquo; Previous</a><span></span></div>
+  </main>
+
+  <footer>Web Based Learning in Biology &ndash; Endocrine Glands</footer>
+  <script>
+    var questions = [
+  {
+    "text": "Endocrine glands are?",
+    "options": [
+      "Duct glands",
+      "Ductless glands",
+      "Organs",
+      "Chemical substances"
+    ],
+    "answer": 1
+  },
+  {
+    "text": "The product secreted by endocrine glands is called?",
+    "options": [
+      "Blood",
+      "Hormone",
+      "Cells",
+      "Organelles"
+    ],
+    "answer": 1
+  },
+  {
+    "text": "The pituitary gland is located at the base of the?",
+    "options": [
+      "Brain",
+      "Kidney",
+      "Larynx",
+      "Stomach"
+    ],
+    "answer": 0
+  },
+  {
+    "text": "Deficiency of growth hormone (GH) causes?",
+    "options": [
+      "Gigantism",
+      "Dwarfism",
+      "Cretinism",
+      "Negative feedback"
+    ],
+    "answer": 1
+  },
+  {
+    "text": "Thyroid stimulating hormone (TSH) stimulates the thyroid to produce?",
+    "options": [
+      "Vasopressin",
+      "Thyroxine",
+      "Sperms",
+      "Oestrogen"
+    ],
+    "answer": 1
+  },
+  {
+    "text": "Deficiency of parathormone causes?",
+    "options": [
+      "Brittle bones",
+      "Softening of teeth",
+      "Swollen face",
+      "Retarded growth"
+    ],
+    "answer": 0
+  },
+  {
+    "text": "The adrenal glands are present on top of the?",
+    "options": [
+      "Lungs",
+      "Kidneys",
+      "Stomach",
+      "Brain"
+    ],
+    "answer": 1
+  },
+  {
+    "text": "Adrenaline hormone is responsible for?",
+    "options": [
+      "Metabolic rate",
+      "Fight or flight response",
+      "Growth",
+      "Physical development"
+    ],
+    "answer": 1
+  },
+  {
+    "text": "Testes produce?",
+    "options": [
+      "Progesterone",
+      "Testosterone",
+      "Adrenaline",
+      "Noradrenaline"
+    ],
+    "answer": 1
+  },
+  {
+    "text": "Which hormone is secreted by the ovaries?",
+    "options": [
+      "Oestrogen",
+      "Adrenaline",
+      "Somatostatin",
+      "Insulin"
+    ],
+    "answer": 0
+  }
+];
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
